@@ -1,6 +1,6 @@
 In this wiki-page we apply code gbmcm to the verification Galactic binary problem of the [LDC](https://lisa-ldc.lal.in2p3.fr/).
 
-Assuming a single-dimension model, with flag --no-rj, (\ie assuming a single source) gbmcmc converges quickly, reproducing the given LDC parameter values. In the following corner-plots red lines indicate the LDC parameter values.
+Assuming a single-dimension model, with flag --no-rj, (\ie assuming a single source) gbmcmc converges quickly, reproducing the given LDC parameter values. In the following corner-plots red lines indicate LDC parameter values.
 
 ![Source 0](https://github.com/tlittenberg/ldasoft/blob/lackeos/galactic_binaries/etc/sources/verification/source0.png)
 ![Source 1](https://github.com/tlittenberg/ldasoft/blob/lackeos/galactic_binaries/etc/sources/verification/source1.png)
